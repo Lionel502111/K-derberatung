@@ -1,0 +1,16 @@
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\bin\Debug\net10.0\Koederberater.exe
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\bin\Debug\net10.0\Koederberater.deps.json
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\bin\Debug\net10.0\Koederberater.runtimeconfig.json
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\bin\Debug\net10.0\Koederberater.runtimeconfig.dev.json
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\bin\Debug\net10.0\Koederberater.dll
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\bin\Debug\net10.0\Koederberater.pdb
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\Koederberater.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\Koederberater.AssemblyInfoInputs.cache
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\Koederberater.AssemblyInfo.cs
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\Koederberater.csproj.CoreCompileInputs.cache
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\Koederberater.dll
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\refint\Koederberater.dll
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\Koederberater.pdb
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\Koederberater.genruntimeconfig.cache
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\ref\Koederberater.dll
+C:\Users\lione.DESKTOP-F657HL2\OneDrive - gibb Berufsfachschule Bern\IMS-Informatik\Koederberater\Koederberater\obj\Debug\net10.0\Koederbe.F70B33A8.Up2Date
